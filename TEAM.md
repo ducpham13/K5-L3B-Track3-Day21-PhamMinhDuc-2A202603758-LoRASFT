@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Phạm Minh Đức · Lớp: L3B · Repo: K5-L3B-Track3-Day21-PhamMinhDuc-2A202603758-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Phạm Minh Đức (trưởng nhóm) | 2A202603758 | Thực hiện toàn bộ | có |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## PhamMinhDuc-2A202603758
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
+- Đã làm gì: Chạy mask audit để hiểu cách tính loss. Train LoRA adapter trên CPU (smoke test). So sánh base vs adapted trên dev tasks. Export GGUF và chạy lại.
+- Đóng góp: 100%

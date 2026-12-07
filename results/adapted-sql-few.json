@@ -1,0 +1,60 @@
+{
+ "contract": "sql",
+ "mode": "few",
+ "model": "Qwen/Qwen3-0.6B + D:\\VinAI\\lab\\K5-L3B-Track3-Day21-PhamMinhDuc-2A202603758-LoRASFT\\adapters\\n21-lora-smoke",
+ "backend": "hf",
+ "label": "live",
+ "k": 1,
+ "temperature": 0.7,
+ "n_tasks": 1,
+ "task_ids": [
+  "B-0005"
+ ],
+ "pass1": 0.0,
+ "pass_k": 0.0,
+ "format": 1.0,
+ "prompt_tokens_per_call": 477,
+ "tokens_per_solved": null,
+ "wall_s": 22.8,
+ "per_task": {
+  "B-0005": 0
+ },
+ "failures": [
+  [
+   "SQL lỗi: no such column: cold_chain",
+   1
+  ]
+ ],
+ "demo_task_ids": [
+  "B-0235",
+  "B-0254",
+  "B-0433",
+  "B-0303"
+ ],
+ "trials": [
+  {
+   "task_id": "B-0005",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 477,
+   "completion_tokens": 53,
+   "ok": false,
+   "reason": "SQL lỗi: no such column: cold_chain"
+  }
+ ],
+ "samples": [
+  {
+   "task_id": "B-0005",
+   "user": "Những xe lạnh nào đang rảnh ở DN1 với tải trọng từ 2000 kg trở lên?",
+   "verdict": {
+    "ok": false,
+    "reason": "SQL lỗi: no such column: cold_chain"
+   },
+   "episode": "```sql\nSELECT vehicles.id, vehicles.type, vehicles.capacity_kg, vehicles.status\nFROM vehicles\nWHERE status = 'available' AND cold_chain = 1 AND capacity_kg >= 2000 AND origin_hub = 'DN1';\n```"
+  }
+ ],
+ "name": "adapted-sql-few",
+ "adapter": "adapters/n21-lora-smoke",
+ "adapter_origin": "student",
+ "evaluation": "live"
+}

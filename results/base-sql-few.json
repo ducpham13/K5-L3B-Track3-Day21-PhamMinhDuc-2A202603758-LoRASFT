@@ -1,0 +1,57 @@
+{
+ "contract": "sql",
+ "mode": "few",
+ "model": "Qwen/Qwen3-0.6B",
+ "backend": "hf",
+ "label": "live",
+ "k": 1,
+ "temperature": 0.7,
+ "n_tasks": 1,
+ "task_ids": [
+  "B-0005"
+ ],
+ "pass1": 0.0,
+ "pass_k": 0.0,
+ "format": 1.0,
+ "prompt_tokens_per_call": 477,
+ "tokens_per_solved": null,
+ "wall_s": 22.2,
+ "per_task": {
+  "B-0005": 0
+ },
+ "failures": [
+  [
+   "kết quả lệch (5 vs 3 dòng)",
+   1
+  ]
+ ],
+ "demo_task_ids": [
+  "B-0235",
+  "B-0254",
+  "B-0433",
+  "B-0303"
+ ],
+ "trials": [
+  {
+   "task_id": "B-0005",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 477,
+   "completion_tokens": 57,
+   "ok": false,
+   "reason": "kết quả lệch (5 vs 3 dòng)"
+  }
+ ],
+ "samples": [
+  {
+   "task_id": "B-0005",
+   "user": "Những xe lạnh nào đang rảnh ở DN1 với tải trọng từ 2000 kg trở lên?",
+   "verdict": {
+    "ok": false,
+    "reason": "kết quả lệch (5 vs 3 dòng)"
+   },
+   "episode": "```sql\nSELECT vehicles.id, vehicles.capacity_kg, vehicles.status\nFROM vehicles\nJOIN hubs ON vehicles.hub = hubs.code\nWHERE hubs.code = 'DN1'\nAND vehicles.capacity_kg >= 2000\nAND vehicles.status = 'available';\n```"
+  }
+ ],
+ "name": "base-sql-few"
+}
